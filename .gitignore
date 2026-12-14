@@ -1,0 +1,17 @@
+# Solidity / Hardhat / Foundry build output
+artifacts/
+cache/
+out/
+build/
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
